@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zomato UX Improvements - Akhil Adapur</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Helvetica Neue', sans-serif; background: #f4f4f4; display: flex; justify-content: center; padding: 20px; }
+    .iphone { width: 360px; height: 740px; background: white; border: 8px solid #333; border-radius: 40px; overflow: hidden; position: relative; }
+    
+    /* Header */
+    .header { padding: 40px 20px 10px; background: #cb202d; color: white; }
+    .header h1 { font-size: 22px; margin: 0; }
+
+    /* Feature 1: Quick Reorder Widget */
+    .section-label { padding: 15px 20px 5px; font-weight: bold; font-size: 14px; color: #333; }
+    .quick-reorder { display: flex; gap: 10px; padding: 10px 20px; overflow-x: auto; }
+    .reorder-card { min-width: 140px; background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+    .reorder-card img { width: 100%; border-radius: 8px; margin-bottom: 8px; }
+    .reorder-btn { background: #cb202d; color: white; border: none; width: 100%; padding: 5px; border-radius: 6px; font-size: 11px; cursor: pointer; }
+
+    /* Feature 2: Allergy Alert System */
+    .menu-item { display: flex; padding: 20px; border-bottom: 1px solid #eee; justify-content: space-between; }
+    .allergy-badge { background: #fff3f3; color: #cb202d; font-size: 10px; padding: 4px 8px; border-radius: 4px; border: 1px solid #ffcccc; margin-top: 5px; display: inline-block; font-weight: bold; }
+    
+    .footer-nav { position: absolute; bottom: 0; width: 100%; height: 60px; border-top: 1px solid #eee; display: flex; justify-content: space-around; align-items: center; background: white; }
+  </style>
+</head>
+<body>
+
+  <div class="iphone">
+    <div class="header">
+      <p style="font-size: 12px; opacity: 0.8;">Delivering to <b>Home</b></p>
+      <h1>Zomato</h1>
+    </div>
+
+    <div class="section-label">TOP PICKS FOR AKHIL</div>
+    <div class="quick-reorder">
+      <div class="reorder-card">
+        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=100&h=80" alt="Biryani">
+        <p style="font-size: 12px; font-weight: bold;">Chicken Biryani</p>
+        <button class="reorder-btn">One-Tap Order</button>
+      </div>
+      <div class="reorder-card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=100&h=80" alt="Pizza">
+        <p style="font-size: 12px; font-weight: bold;">Margherita Pizza</p>
+        <button class="reorder-btn">One-Tap Order</button>
+      </div>
+    </div>
+
+    <div class="section-label">RECOMMENDED DISHES</div>
+    <div class="menu-item">
+      <div>
+        <h4 style="margin:0;">Paneer Butter Masala</h4>
+        <p style="font-size: 11px; color: #666;">Rich creamy gravy with cottage cheese</p>
+        <span class="allergy-badge"><i data-lucide="alert-triangle" size="10" style="vertical-align: middle;"></i> CONTAINS DAIRY</span>
+      </div>
+      <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=60&h=60" style="border-radius: 8px;">
+    </div>
+
+    <div class="footer-nav">
+      <i data-lucide="home" color="#cb202d"></i>
+      <i data-lucide="shopping-bag" color="#999"></i>
+      <i data-lucide="user" color="#999"></i>
+    </div>
+  </div>
+
+  <script>lucide.createIcons();</script>
+</body>
+</html>
